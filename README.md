@@ -48,7 +48,7 @@ behaves, what it is built from, what to watch out for and how to know it works.
 
 ## Notes
 
-- Not tested with real input in the build this came from: the keyboard, dragging pins, snooze waking on time, the
-  reason shown on blocked rows, and a window restart for the working time. The RECIPE lists the details.
+- Keyboard tested with real keys. Not tested with real input in the build this came from: dragging pins, snooze
+  waking on time, the reason shown on blocked rows, and a window restart for the working time.
 - `mods/horde-tabs` is a clone of Herdr's `tabs` mod (version 0.1.18); it will not follow updates of the original.
 - MIT license (see `LICENSE`).
