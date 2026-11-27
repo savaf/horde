@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Optional. Board V shows cost, tokens and plan limits for Claude Code agents. Claude Code only hands that to its
-# statusLine script, so this snippet saves it, one small JSON per session, where the `tabs-stats` mod reads it:
+# Optional. Horde shows cost, tokens and plan limits for Claude Code agents. Claude Code only hands that to its
+# statusLine script, so this snippet saves it, one small JSON per session, where the `horde-tabs` mod reads it:
 #
 #   ~/.cache/claude-session-stats/<session id>.json
 #

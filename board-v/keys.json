@@ -1,5 +1,0 @@
-{
-  "layout:board-v": {
-    "ctrl-shift-a": "board.focus"
-  }
-}

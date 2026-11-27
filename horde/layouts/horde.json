@@ -36,7 +36,7 @@
               "id": "agents",
               "type": "block",
               "content": {
-                "mod": "board",
+                "mod": "horde-board",
                 "props": {
                   "vertical": true
                 }
@@ -78,7 +78,7 @@
           "id": "tabs",
           "type": "block",
           "content": {
-            "mod": "tabs-stats"
+            "mod": "horde-tabs"
           },
           "size": {
             "px": 42
@@ -183,5 +183,5 @@
     12,
     16
   ],
-  "preview": "layouts/board-v.svg"
+  "preview": "layouts/horde.svg"
 }

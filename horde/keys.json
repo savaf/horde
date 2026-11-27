@@ -1,0 +1,5 @@
+{
+  "layout:horde": {
+    "ctrl-shift-a": "horde-board.focus"
+  }
+}
